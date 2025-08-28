@@ -1,0 +1,181 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\SWETHIKA\\Source\\Repos\\MaverickBankSolution\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{34E23A01-A994-4C15-826B-3658CA6C2D33}|MaverickBank\\MaverickBank.csproj|c:\\users\\swethika\\source\\repos\\maverickbanksolution\\maverickbank\\services\\customerprofileservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34E23A01-A994-4C15-826B-3658CA6C2D33}|MaverickBank\\MaverickBank.csproj|solutionrelative:maverickbank\\services\\customerprofileservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34E23A01-A994-4C15-826B-3658CA6C2D33}|MaverickBank\\MaverickBank.csproj|c:\\users\\swethika\\source\\repos\\maverickbanksolution\\maverickbank\\interfaces\\icustomerprofilerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34E23A01-A994-4C15-826B-3658CA6C2D33}|MaverickBank\\MaverickBank.csproj|solutionrelative:maverickbank\\interfaces\\icustomerprofilerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34E23A01-A994-4C15-826B-3658CA6C2D33}|MaverickBank\\MaverickBank.csproj|c:\\users\\swethika\\source\\repos\\maverickbanksolution\\maverickbank\\repositories\\customerprofilerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34E23A01-A994-4C15-826B-3658CA6C2D33}|MaverickBank\\MaverickBank.csproj|solutionrelative:maverickbank\\repositories\\customerprofilerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34E23A01-A994-4C15-826B-3658CA6C2D33}|MaverickBank\\MaverickBank.csproj|c:\\users\\swethika\\source\\repos\\maverickbanksolution\\maverickbank\\model\\dtos\\beneficiarydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34E23A01-A994-4C15-826B-3658CA6C2D33}|MaverickBank\\MaverickBank.csproj|solutionrelative:maverickbank\\model\\dtos\\beneficiarydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34E23A01-A994-4C15-826B-3658CA6C2D33}|MaverickBank\\MaverickBank.csproj|c:\\users\\swethika\\source\\repos\\maverickbanksolution\\maverickbank\\model\\dtos\\accountdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34E23A01-A994-4C15-826B-3658CA6C2D33}|MaverickBank\\MaverickBank.csproj|solutionrelative:maverickbank\\model\\dtos\\accountdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34E23A01-A994-4C15-826B-3658CA6C2D33}|MaverickBank\\MaverickBank.csproj|c:\\users\\swethika\\source\\repos\\maverickbanksolution\\maverickbank\\model\\dtos\\customerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34E23A01-A994-4C15-826B-3658CA6C2D33}|MaverickBank\\MaverickBank.csproj|solutionrelative:maverickbank\\model\\dtos\\customerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34E23A01-A994-4C15-826B-3658CA6C2D33}|MaverickBank\\MaverickBank.csproj|c:\\users\\swethika\\source\\repos\\maverickbanksolution\\maverickbank\\model\\dtos\\loandto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34E23A01-A994-4C15-826B-3658CA6C2D33}|MaverickBank\\MaverickBank.csproj|solutionrelative:maverickbank\\model\\dtos\\loandto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34E23A01-A994-4C15-826B-3658CA6C2D33}|MaverickBank\\MaverickBank.csproj|c:\\users\\swethika\\source\\repos\\maverickbanksolution\\maverickbank\\interfaces\\icustomerprofileservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34E23A01-A994-4C15-826B-3658CA6C2D33}|MaverickBank\\MaverickBank.csproj|solutionrelative:maverickbank\\interfaces\\icustomerprofileservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34E23A01-A994-4C15-826B-3658CA6C2D33}|MaverickBank\\MaverickBank.csproj|c:\\users\\swethika\\source\\repos\\maverickbanksolution\\maverickbank\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34E23A01-A994-4C15-826B-3658CA6C2D33}|MaverickBank\\MaverickBank.csproj|solutionrelative:maverickbank\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 12,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3822e751-eb69-4b0e-b301-595a9e4c74d5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ICustomerProfileRepository.cs",
+              "DocumentMoniker": "C:\\Users\\SWETHIKA\\Source\\Repos\\MaverickBankSolution\\MaverickBank\\Interfaces\\ICustomerProfileRepository.cs",
+              "RelativeDocumentMoniker": "MaverickBank\\Interfaces\\ICustomerProfileRepository.cs",
+              "ToolTip": "C:\\Users\\SWETHIKA\\Source\\Repos\\MaverickBankSolution\\MaverickBank\\Interfaces\\ICustomerProfileRepository.cs",
+              "RelativeToolTip": "MaverickBank\\Interfaces\\ICustomerProfileRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAABgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T19:02:14.032Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CustomerProfileRepository.cs",
+              "DocumentMoniker": "C:\\Users\\SWETHIKA\\Source\\Repos\\MaverickBankSolution\\MaverickBank\\Repositories\\CustomerProfileRepository.cs",
+              "RelativeDocumentMoniker": "MaverickBank\\Repositories\\CustomerProfileRepository.cs",
+              "ToolTip": "C:\\Users\\SWETHIKA\\Source\\Repos\\MaverickBankSolution\\MaverickBank\\Repositories\\CustomerProfileRepository.cs",
+              "RelativeToolTip": "MaverickBank\\Repositories\\CustomerProfileRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T18:55:52.688Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ICustomerProfileService.cs",
+              "DocumentMoniker": "C:\\Users\\SWETHIKA\\Source\\Repos\\MaverickBankSolution\\MaverickBank\\Interfaces\\ICustomerProfileService.cs",
+              "RelativeDocumentMoniker": "MaverickBank\\Interfaces\\ICustomerProfileService.cs",
+              "ToolTip": "C:\\Users\\SWETHIKA\\Source\\Repos\\MaverickBankSolution\\MaverickBank\\Interfaces\\ICustomerProfileService.cs",
+              "RelativeToolTip": "MaverickBank\\Interfaces\\ICustomerProfileService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T18:48:08.068Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "BeneficiaryDto.cs",
+              "DocumentMoniker": "C:\\Users\\SWETHIKA\\Source\\Repos\\MaverickBankSolution\\MaverickBank\\Model\\DTOs\\BeneficiaryDto.cs",
+              "RelativeDocumentMoniker": "MaverickBank\\Model\\DTOs\\BeneficiaryDto.cs",
+              "ToolTip": "C:\\Users\\SWETHIKA\\Source\\Repos\\MaverickBankSolution\\MaverickBank\\Model\\DTOs\\BeneficiaryDto.cs",
+              "RelativeToolTip": "MaverickBank\\Model\\DTOs\\BeneficiaryDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T18:47:10.135Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "LoanDto.cs",
+              "DocumentMoniker": "C:\\Users\\SWETHIKA\\Source\\Repos\\MaverickBankSolution\\MaverickBank\\Model\\DTOs\\LoanDto.cs",
+              "RelativeDocumentMoniker": "MaverickBank\\Model\\DTOs\\LoanDto.cs",
+              "ToolTip": "C:\\Users\\SWETHIKA\\Source\\Repos\\MaverickBankSolution\\MaverickBank\\Model\\DTOs\\LoanDto.cs",
+              "RelativeToolTip": "MaverickBank\\Model\\DTOs\\LoanDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T18:45:24.481Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AccountDto.cs",
+              "DocumentMoniker": "C:\\Users\\SWETHIKA\\Source\\Repos\\MaverickBankSolution\\MaverickBank\\Model\\DTOs\\AccountDto.cs",
+              "RelativeDocumentMoniker": "MaverickBank\\Model\\DTOs\\AccountDto.cs",
+              "ToolTip": "C:\\Users\\SWETHIKA\\Source\\Repos\\MaverickBankSolution\\MaverickBank\\Model\\DTOs\\AccountDto.cs",
+              "RelativeToolTip": "MaverickBank\\Model\\DTOs\\AccountDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T18:39:10.511Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CustomerDto.cs",
+              "DocumentMoniker": "C:\\Users\\SWETHIKA\\Source\\Repos\\MaverickBankSolution\\MaverickBank\\Model\\DTOs\\CustomerDto.cs",
+              "RelativeDocumentMoniker": "MaverickBank\\Model\\DTOs\\CustomerDto.cs",
+              "ToolTip": "C:\\Users\\SWETHIKA\\Source\\Repos\\MaverickBankSolution\\MaverickBank\\Model\\DTOs\\CustomerDto.cs",
+              "RelativeToolTip": "MaverickBank\\Model\\DTOs\\CustomerDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T18:35:59.551Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "EmployeeController.cs",
+              "DocumentMoniker": "C:\\Users\\SWETHIKA\\Source\\Repos\\MaverickBankSolution\\MaverickBank\\Controllers\\EmployeeController.cs",
+              "RelativeDocumentMoniker": "MaverickBank\\Controllers\\EmployeeController.cs",
+              "ToolTip": "C:\\Users\\SWETHIKA\\Source\\Repos\\MaverickBankSolution\\MaverickBank\\Controllers\\EmployeeController.cs",
+              "RelativeToolTip": "MaverickBank\\Controllers\\EmployeeController.cs",
+              "ViewState": "AgIAAEsAAAAAAAAAAAAAAFsAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T11:44:03.091Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CustomerProfileService.cs",
+              "DocumentMoniker": "C:\\Users\\SWETHIKA\\Source\\Repos\\MaverickBankSolution\\MaverickBank\\Services\\CustomerProfileService.cs",
+              "RelativeDocumentMoniker": "MaverickBank\\Services\\CustomerProfileService.cs",
+              "ToolTip": "C:\\Users\\SWETHIKA\\Source\\Repos\\MaverickBankSolution\\MaverickBank\\Services\\CustomerProfileService.cs",
+              "RelativeToolTip": "MaverickBank\\Services\\CustomerProfileService.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABQAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T18:32:37.023Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

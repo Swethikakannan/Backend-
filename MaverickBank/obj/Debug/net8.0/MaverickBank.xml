@@ -1,0 +1,176 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>MaverickBank</name>
+    </assembly>
+    <members>
+        <member name="T:MaverickBank.Migrations.Init">
+            <inheritdoc />
+        </member>
+        <member name="M:MaverickBank.Migrations.Init.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:MaverickBank.Migrations.Init.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:MaverickBank.Migrations.Init.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="T:MaverickBank.Migrations.SeedRoles">
+            <inheritdoc />
+        </member>
+        <member name="M:MaverickBank.Migrations.SeedRoles.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:MaverickBank.Migrations.SeedRoles.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:MaverickBank.Migrations.SeedRoles.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="T:MaverickBank.Migrations.SeedGenderMaster">
+            <inheritdoc />
+        </member>
+        <member name="M:MaverickBank.Migrations.SeedGenderMaster.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:MaverickBank.Migrations.SeedGenderMaster.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:MaverickBank.Migrations.SeedGenderMaster.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="T:MaverickBank.Migrations.AddCityAndStateToCustomerProfile">
+            <inheritdoc />
+        </member>
+        <member name="M:MaverickBank.Migrations.AddCityAndStateToCustomerProfile.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:MaverickBank.Migrations.AddCityAndStateToCustomerProfile.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:MaverickBank.Migrations.AddCityAndStateToCustomerProfile.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="T:MaverickBank.Migrations.MakeCityStateNullable">
+            <inheritdoc />
+        </member>
+        <member name="M:MaverickBank.Migrations.MakeCityStateNullable.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:MaverickBank.Migrations.MakeCityStateNullable.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:MaverickBank.Migrations.MakeCityStateNullable.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="T:MaverickBank.Migrations.SeedBranchMaster">
+            <inheritdoc />
+        </member>
+        <member name="M:MaverickBank.Migrations.SeedBranchMaster.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:MaverickBank.Migrations.SeedBranchMaster.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:MaverickBank.Migrations.SeedBranchMaster.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="T:MaverickBank.Migrations.UpdateTransactionAndSeedAccountType">
+            <inheritdoc />
+        </member>
+        <member name="M:MaverickBank.Migrations.UpdateTransactionAndSeedAccountType.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:MaverickBank.Migrations.UpdateTransactionAndSeedAccountType.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:MaverickBank.Migrations.UpdateTransactionAndSeedAccountType.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="T:MaverickBank.Migrations.AddMaxLoanAmountToLoanTypeMaster">
+            <inheritdoc />
+        </member>
+        <member name="M:MaverickBank.Migrations.AddMaxLoanAmountToLoanTypeMaster.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:MaverickBank.Migrations.AddMaxLoanAmountToLoanTypeMaster.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:MaverickBank.Migrations.AddMaxLoanAmountToLoanTypeMaster.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="T:MaverickBank.Migrations.AddLoanEntitiesAndUpdates">
+            <inheritdoc />
+        </member>
+        <member name="M:MaverickBank.Migrations.AddLoanEntitiesAndUpdates.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:MaverickBank.Migrations.AddLoanEntitiesAndUpdates.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:MaverickBank.Migrations.AddLoanEntitiesAndUpdates.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="T:MaverickBank.Migrations.SeedLoanTypes">
+            <inheritdoc />
+        </member>
+        <member name="M:MaverickBank.Migrations.SeedLoanTypes.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:MaverickBank.Migrations.SeedLoanTypes.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:MaverickBank.Migrations.SeedLoanTypes.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="T:MaverickBank.Migrations.AddBeneficiaryEntity">
+            <inheritdoc />
+        </member>
+        <member name="M:MaverickBank.Migrations.AddBeneficiaryEntity.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:MaverickBank.Migrations.AddBeneficiaryEntity.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:MaverickBank.Migrations.AddBeneficiaryEntity.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="T:MaverickBank.Migrations.AddBalanceAfterTransactionToTransactions">
+            <inheritdoc />
+        </member>
+        <member name="M:MaverickBank.Migrations.AddBalanceAfterTransactionToTransactions.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:MaverickBank.Migrations.AddBalanceAfterTransactionToTransactions.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:MaverickBank.Migrations.AddBalanceAfterTransactionToTransactions.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="T:MaverickBank.Migrations.AddBalanceAfterTransaction">
+            <inheritdoc />
+        </member>
+        <member name="M:MaverickBank.Migrations.AddBalanceAfterTransaction.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:MaverickBank.Migrations.AddBalanceAfterTransaction.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:MaverickBank.Migrations.AddBalanceAfterTransaction.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="T:MaverickBank.Migrations.UpdateAccountStatus">
+            <inheritdoc />
+        </member>
+        <member name="M:MaverickBank.Migrations.UpdateAccountStatus.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:MaverickBank.Migrations.UpdateAccountStatus.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:MaverickBank.Migrations.UpdateAccountStatus.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+    </members>
+</doc>

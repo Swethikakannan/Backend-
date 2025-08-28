@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36310.24
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MaverickBank", "MaverickBank\MaverickBank.csproj", "{34E23A01-A994-4C15-826B-3658CA6C2D33}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MaverickBankTest", "MaverickBankTest\MaverickBankTest.csproj", "{C83AD316-EAC9-4824-B120-5FB2B244F153}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{34E23A01-A994-4C15-826B-3658CA6C2D33}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{34E23A01-A994-4C15-826B-3658CA6C2D33}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{34E23A01-A994-4C15-826B-3658CA6C2D33}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{34E23A01-A994-4C15-826B-3658CA6C2D33}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C83AD316-EAC9-4824-B120-5FB2B244F153}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C83AD316-EAC9-4824-B120-5FB2B244F153}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C83AD316-EAC9-4824-B120-5FB2B244F153}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C83AD316-EAC9-4824-B120-5FB2B244F153}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {74B4CE03-4074-46AF-AA32-AC32FA20D8B8}
+	EndGlobalSection
+EndGlobal
